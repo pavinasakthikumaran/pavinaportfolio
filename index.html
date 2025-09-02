@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>S. Pavina Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>S. Pavina</h1>
+  <nav>
+    <button class="nav-btn active" data-target="home">Home</button>
+    <button class="nav-btn" data-target="about">About Me</button>
+    <button class="nav-btn" data-target="certificate">Certificate</button>
+    <button class="nav-btn" data-target="profile">Profile</button>
+    <button class="nav-btn" data-target="conference">Conference</button>
+    <button class="nav-btn" data-target="contact">Contact</button>
+    <button class="nav-btn" data-target="email">Email</button>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="active">
+    <h2>Welcome to S. Pavina's Portfolio</h2>
+    <p>This is the home page. Explore my work and achievements!</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am S. Pavina, a passionate professional dedicated to excellence. I enjoy working on innovative projects and continuously learning new skills.</p>
+  </section>
+
+  <section id="certificate">
+    <h2>Certificates</h2>
+    <ul>
+      <li>Certificate in Web Development - XYZ Institute</li>
+      <li>Advanced JavaScript Certificate - ABC Academy</li>
+      <li>UI/UX Design Certificate - Design School</li>
+    </ul>
+  </section>
+
+  <section id="profile">
+    <h2>Profile</h2>
+    <p>Name: S. Pavina</p>
+    <p>Profession: Web Developer & Designer</p>
+    <p>Skills: HTML, CSS, JavaScript, React, UX/UI Design</p>
+  </section>
+
+  <section id="conference">
+    <h2>Conference</h2>
+    <p>I have attended and spoken at various conferences:</p>
+    <ul>
+      <li>Web Dev Summit 2024</li>
+      <li>International UX Conference 2023</li>
+      <li>Tech Innovations Forum 2022</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Feel free to reach out via phone or social media:</p>
+    <ul>
+      <li>Phone: +123-456-7890</li>
+      <li>LinkedIn: <a href="https://linkedin.com/in/spavina" target="_blank">linkedin.com/in/spavina</a></li>
+      <li>Twitter: <a href="https://twitter.com/spavina" target="_blank">@spavina</a></li>
+    </ul>
+  </section>
+
+  <section id="email">
+    <h2>Email Me</h2>
+    <form id="emailForm">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" required placeholder="Enter your name" />
+      
+      <label for="emailAddress">Your Email:</label>
+      <input type="email" id="emailAddress" required placeholder="Enter your email" />
+      
+      <label for="message">Message:</label>
+      <textarea id="message" rows="5" required placeholder="Write your message here"></textarea>
+      
+      <button type="submit">Send Email</button>
+    </form>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
